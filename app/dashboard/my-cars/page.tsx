@@ -4,14 +4,13 @@ import type React from "react"
 import { useEffect, useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
-import { Search, Plus } from "lucide-react"
+import { Search } from "lucide-react"
 import { toast } from "sonner"
 
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import AddCar from "../cars/add-car"
 import config from "../../../config"
 
 interface Car {

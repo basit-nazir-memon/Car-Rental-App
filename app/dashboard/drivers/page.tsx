@@ -3,11 +3,10 @@
 import type React from "react";
 
 import { useEffect, useState } from "react";
-import { Loader2, Search, UserPlus, Download, Trash2, X } from "lucide-react";
+import { Loader2, Search, UserPlus, Download, Trash2 } from "lucide-react";
 import Image from "next/image";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
-import { format } from "date-fns";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { Search, Calendar, Car, User, Clock, DollarSign, ArrowUpDown } from "lucide-react"
+import { Search, Calendar, Car, User, DollarSign } from "lucide-react"
 import { format, addDays } from "date-fns"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"

@@ -9,10 +9,6 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { addDays } from "date-fns"
 import { DateRange, DayPicker } from "react-day-picker"
 import "react-day-picker/dist/style.css"
-import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider'
-import { AdapterDateFns } from '@mui/x-date-pickers/AdapterDateFns'
-import { DatePicker } from '@mui/x-date-pickers/DatePicker'
-import { TextField, Box, Typography, Paper, Grid } from '@mui/material'
 import { toast } from "sonner"
 
 import { Button } from "@/components/ui/button"

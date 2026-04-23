@@ -4,7 +4,7 @@ import type React from "react";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronLeft, Calendar, AlertTriangle, DollarSign, FileDown } from "lucide-react";
+import { Calendar, DollarSign, FileDown } from "lucide-react";
 import { format } from "date-fns";
 import {
   AreaChart,

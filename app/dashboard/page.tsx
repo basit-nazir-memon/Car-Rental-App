@@ -7,9 +7,6 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { useAuth } from "@/lib/auth";
-import { Car, Calendar, DollarSign, Users, Clock } from "lucide-react";
 import { useEffect, useState } from "react";
 import {
   AreaChart,

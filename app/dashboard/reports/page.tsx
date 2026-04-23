@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useEffect, useRef } from "react"
-import { Download, Printer, Calendar, DollarSign, Car, TrendingUp, Wrench, FileText } from "lucide-react"
+import { Printer, DollarSign, TrendingUp, Wrench, FileText } from "lucide-react"
 import { format } from "date-fns"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
