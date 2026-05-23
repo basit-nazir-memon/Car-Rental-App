@@ -136,7 +136,13 @@ export default function StakeholdersPage() {
           "Content-Type": "application/json",
           "Authorization": `Bearer ${token}`,
         },
-        body: JSON.stringify(newStakeholder),
+        body: JSON.stringify({
+          fullName: newStakeholder.fullName,
+          idCardNumber: newStakeholder.idCardNumber.replace(/\D/g, ""),
+          email: newStakeholder.email,
+          cellPhone: newStakeholder.cellPhone.replace(/\D/g, ""),
+          commissionPercentage: Number(newStakeholder.commissionPercentage),
+        }),
       })
 
       const data = await response.json()

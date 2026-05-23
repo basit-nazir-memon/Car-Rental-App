@@ -122,11 +122,12 @@ export default function EmployeesPage() {
     if (
       !newEmployee.name ||
       !newEmployee.idCard ||
+      !newEmployee.address ||
       !newEmployee.email ||
       !newEmployee.password ||
       !newEmployee.age
     ) {
-      toast.error("Name, ID Card, Email, Password, and Age are required");
+      toast.error("Name, ID Card, Address, Email, Password, and Age are required");
       return;
     }
 
@@ -159,7 +160,15 @@ export default function EmployeesPage() {
       const token = localStorage.getItem("token");
       const response = await axios.post(
         `${config.backendUrl}/employees`,
-        newEmployee,
+        {
+          name: newEmployee.name,
+          idCard: newEmployee.idCard.replace(/\D/g, ""),
+          address: newEmployee.address,
+          age: Number(newEmployee.age),
+          email: newEmployee.email,
+          password: newEmployee.password,
+          profilePicture: newEmployee.profilePicture,
+        },
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -187,7 +196,7 @@ export default function EmployeesPage() {
       toast.success("Employee added successfully!");
     } catch (error: any) {
       console.error("Error adding employee:", error);
-      toast.error(error?.response?.data?.message || "Failed to add employee.");
+      toast.error(error?.response?.data?.error || error?.response?.data?.message || "Failed to add employee.");
     }
   };
 

@@ -143,8 +143,8 @@ export default function CustomersPage() {
         body: JSON.stringify({
           fullName: newCustomer.name,
           careOf: newCustomer.careOf,
-          phoneNumber: newCustomer.phone,
-          idCardNumber: newCustomer.idCard,
+          phoneNumber: newCustomer.phone.replace(/\D/g, ""),
+          idCardNumber: newCustomer.idCard.replace(/\D/g, ""),
           email: newCustomer.email || undefined,
           address: newCustomer.address || undefined
         }),
